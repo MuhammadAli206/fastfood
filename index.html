@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FastBite - Premium Fast Food</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ============================
+       NAVBAR
+  ============================ -->
+  <header class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="logo">Fast<span>Bite</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#hero" class="active">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#menu">Deals</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="cart-btn" id="cartBtn" aria-label="Open Cart">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============================
+       HERO SLIDER
+  ============================ -->
+  <section class="hero" id="hero">
+    <div class="slider-container">
+      <div class="slider" id="slider">
+        <!-- Slide 1 -->
+        <div class="slide active" style="background: linear-gradient(135deg, #1a1a2e 0%, #e4002b 100%);">
+          <div class="slide-content">
+            <div class="slide-text">
+              <h1>Crave-Worthy <span>Burgers</span></h1>
+              <p>Juicy, grilled perfection with our signature sauce. Every bite is an explosion of flavor!</p>
+              <a href="#menu" class="btn btn-primary">Order Now <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="slide-image">
+              <div class="food-placeholder burger-icon">🍔</div>
+            </div>
+          </div>
+        </div>
+        <!-- Slide 2 -->
+        <div class="slide" style="background: linear-gradient(135deg, #e4002b 0%, #ff6b00 100%);">
+          <div class="slide-content">
+            <div class="slide-text">
+              <h1>Fried Chicken <span>Festival</span></h1>
+              <p>Crispy, golden, and irresistibly tasty. Our secret 11 herbs & spices make the difference!</p>
+              <a href="#menu" class="btn btn-primary">Order Now <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="slide-image">
+              <div class="food-placeholder chicken-icon">🍗</div>
+            </div>
+          </div>
+        </div>
+        <!-- Slide 3 -->
+        <div class="slide" style="background: linear-gradient(135deg, #ff6b00 0%, #ffc107 100%);">
+          <div class="slide-content">
+            <div class="slide-text">
+              <h1>Pizza <span>Mania</span></h1>
+              <p>Freshly baked, cheese-loaded pizzas with premium toppings. Satisfaction guaranteed!</p>
+              <a href="#menu" class="btn btn-primary">Order Now <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="slide-image">
+              <div class="food-placeholder pizza-icon">🍕</div>
+            </div>
+          </div>
+        </div>
+        <!-- Slide 4 -->
+        <div class="slide" style="background: linear-gradient(135deg, #1a1a2e 0%, #ffc107 100%);">
+          <div class="slide-content">
+            <div class="slide-text">
+              <h1>Family <span>Deals</span></h1>
+              <p>Feast for the whole family at unbeatable prices. Share the joy, share the flavor!</p>
+              <a href="#menu" class="btn btn-primary">Order Now <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="slide-image">
+              <div class="food-placeholder deal-icon">🎉</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slider Controls -->
+      <button class="slider-arrow prev" id="sliderPrev"><i class="fas fa-chevron-left"></i></button>
+      <button class="slider-arrow next" id="sliderNext"><i class="fas fa-chevron-right"></i></button>
+      <div class="slider-dots" id="sliderDots">
+        <span class="dot active" data-index="0"></span>
+        <span class="dot" data-index="1"></span>
+        <span class="dot" data-index="2"></span>
+        <span class="dot" data-index="3"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       TOP SELLING PRODUCTS
+  ============================ -->
+  <section class="top-selling section-padding" id="top-selling">
+    <div class="container">
+      <div class="section-header">
+        <h2>Top Selling</h2>
+        <p>Our customers' absolute favorites!</p>
+      </div>
+      <div class="product-grid" id="topSellingGrid">
+        <!-- Dynamically rendered -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       FULL MENU WITH TABS
+  ============================ -->
+  <section class="menu section-padding" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <h2>Our Full Menu</h2>
+        <p>Explore our delicious range of fast food</p>
+      </div>
+      <div class="menu-tabs" id="menuTabs">
+        <button class="tab-btn active" data-category="burgers">Burgers</button>
+        <button class="tab-btn" data-category="pizza">Pizza</button>
+        <button class="tab-btn" data-category="chicken">Fried Chicken</button>
+        <button class="tab-btn" data-category="deals">Deals</button>
+        <button class="tab-btn" data-category="drinks">Drinks</button>
+        <button class="tab-btn" data-category="sides">Sides</button>
+      </div>
+      <div class="product-grid" id="menuGrid">
+        <!-- Dynamically rendered -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       WHY CHOOSE US / ABOUT
+  ============================ -->
+  <section class="about section-padding" id="about">
+    <div class="container">
+      <div class="section-header">
+        <h2>Why Choose FastBite?</h2>
+        <p>We deliver more than just food — we deliver happiness!</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fas fa-bolt"></i></div>
+          <h3>Fast Delivery</h3>
+          <p>30-minute delivery or it's free! We value your time as much as you do.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fas fa-leaf"></i></div>
+          <h3>Fresh Ingredients</h3>
+          <p>100% fresh, never frozen. We source locally for the best quality.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fas fa-tag"></i></div>
+          <h3>Best Price</h3>
+          <p>Premium taste without the premium price tag. Value for every rupee!</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fas fa-hand-sparkles"></i></div>
+          <h3>Hygienic Food</h3>
+          <p>Prepared in spotless kitchens with the highest safety standards.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       FOOTER / CONTACT
+  ============================ -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>Fast<span>Bite</span></h3>
+          <p>Your go-to destination for mouth-watering fast food. Taste the difference!</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#top-selling">Top Selling</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Info</h4>
+          <ul class="contact-info">
+            <li><i class="fas fa-map-marker-alt"></i> 123 Food Street, Gulberg, Lahore</li>
+            <li><i class="fas fa-phone-alt"></i> 0331-6672211</li>
+            <li><i class="fas fa-envelope"></i> info@fastbite.com</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Working Hours</h4>
+          <ul class="hours">
+            <li><span>Mon - Fri:</span> 11:00 AM - 11:00 PM</li>
+            <li><span>Saturday:</span> 11:00 AM - 12:00 AM</li>
+            <li><span>Sunday:</span> 12:00 PM - 10:00 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 <strong>FastBite</strong>. All rights reserved. | Made with <i class="fas fa-heart"></i> for food lovers</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================
+       CART SIDEBAR
+  ============================ -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3>Your Order <i class="fas fa-shopping-bag"></i></h3>
+      <button class="cart-close" id="cartClose"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <div class="cart-empty">
+        <i class="fas fa-shopping-bag"></i>
+        <p>Your cart is empty!</p>
+        <span>Add some delicious items from our menu</span>
+      </div>
+    </div>
+    <div class="cart-footer" id="cartFooter">
+      <div class="cart-total">
+        <span>Total:</span>
+        <span class="total-price" id="totalPrice">Rs. 0</span>
+      </div>
+      <button class="btn btn-whatsapp" id="whatsappBtn">
+        <i class="fab fa-whatsapp"></i> Checkout via WhatsApp
+      </button>
+    </div>
+  </aside>
+
+  <!-- ============================
+       SCRIPTS
+  ============================ -->
+  <script src="js/script.js"></script>
+</body>
+</html>
